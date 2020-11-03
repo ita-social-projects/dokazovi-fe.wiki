@@ -81,6 +81,11 @@ Closes #234
 or in case of multiple issues:
 Closes #123, #245, #992
 
+Example:
+
+**Closes #392**
+**Breaks foo.bar api, foo.baz should be used instead**
+
 # Pull request
 1. The title should contain the task number and a short description, for example:
 

@@ -14,12 +14,12 @@ All **feature** branches creates and merge *only* from/to **develop** branch.
 
 Working process:
 * **Step 1**
-  * Clone this repo to your local computer using next command `git clone https://github.com/ita-social-projects/dokazovi-fe.git`
+  * Clone this repo to your local computer using next command: `git clone https://github.com/ita-social-projects/dokazovi-fe.git`
 * **Step 2**
-  * Create new **feature** branch from **develop** branch
-  * Make commits to your **feature** branch
-  * Checkout to your local **develop** branch, download new commits from remote **develop** using `git pull origin develop`
-  * Merge your **feature** branch to your local **develop** branch (note: fix merge conflicts if necessary)
+  * Create new **feature** branch from **develop** branch using: `git checkout -b feature_name`
+  * Added new files and make commits to your **feature** branch using: `git add .`,`git commit -m "commit message"`
+  * Checkout to your local **develop** branch `git checkout develop`, download new commits from remote **develop** using: `git pull origin develop`
+  * Merge your **feature** branch to your local **develop** branch using: `git checkout develop`, `git merge feature-branch-name` (note: fix merge conflicts if necessary)
 * **Step 3**
   * Make pull request to remote **develop** using [dokazovi-fe](https://github.com/ita-social-projects/dokazovi-fe)
 

@@ -1,9 +1,8 @@
-# Branching Strategy
-
-***
 ## Chosen strategy - Git Flow
 ![Git Flow](https://i.imgur.com/QWH9Qgb.png)
+
 ***
+
 We have next branches:
 1. **master**
 2. **hotfix**
@@ -11,7 +10,7 @@ We have next branches:
 4. **develop**
 5. **feature**
 
-All **feature** branches creates and merge from/to **develop** branch.
+All **feature** branches creates and merge *only* from/to **develop** branch.
 
 Working process:
 * **Step 1**
@@ -19,7 +18,7 @@ Working process:
 * **Step 2**
   * Create new **feature** branch from **develop** branch
   * Make commits to your **feature** branch
-  * Checkout to your local **develop** branch download new commits from remote develop using `git pull origin develop`
+  * Checkout to your local **develop** branch, download new commits from remote **develop** using `git pull origin develop`
   * Merge your **feature** branch to your local **develop** branch (note: fix merge conflicts if necessary)
 * **Step 3**
   * Make pull request to remote **develop** using [dokazovi-fe](https://github.com/ita-social-projects/dokazovi-fe)
@@ -35,15 +34,14 @@ Working process:
 ![GitLab Flow](https://i.imgur.com/YiC4YbI.png)
 
 ***
+
 ## Useful links:
 * [Git branching strategies](https://pradeeploganathan.com/git/git-branching-strategies/)
 * [4 branching workflows for Git](https://medium.com/@patrickporto/4-branching-workflows-for-git-30d0aaee7bf)
 * [One Flow strategy](https://www.endoflineblog.com/gitflow-considered-harmful)
 * [Branching стратегии в Git](https://bool.dev/blog/detail/git-branching-strategies)
 
-
 ***
-
 
 ## My presentation:
 [Presentation](https://smallpdf.com/shared#st=076ee94d-07ef-4b96-97c1-b695f8f57bd0&fn=Presentation+%284-3%29+1024x768+px.pdf&ct=1604335009409&tl=share-document&rf=link)

@@ -69,6 +69,14 @@ Use the body to explain motivation for the change and contrasts with previous be
 
 ## Message footer
 
+* BREAKING CHANGE
+  All breaking changes have to be mentioned as a breaking change block in the footer, which should start with the word BREAKING CHANGE: with a space or two newlines. The rest of the commit message is then the description of the change, justification and migration notes. 
+* Referencing issues
+  Closed bugs should be listed on a separate line in the footer prefixed with "Closes" keyword like this:
+Closes #234
+  or in case of multiple issues:
+Closes #123, #245, #992
+
 # Pull request
 1. The title should contain the task number and a short description, for example:
 

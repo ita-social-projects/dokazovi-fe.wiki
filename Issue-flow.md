@@ -1,6 +1,6 @@
-## Start
-1. Взять в работу issue, добавив себя в Assignees
-2. Создать новую ветку, в название включить номер таски и краткое описание, например
+# Start
+1. Get the issue to work, add yourself to the Assignees
+2. Create a new branch, include the task number and a short description in the name, for example:
 
  ```git checkout -b 'issue_4_routing_setup'```
 
@@ -69,14 +69,14 @@ Use the body to explain motivation for the change and contrasts with previous be
 
 ## Message footer
 
-## Pull request
-1. Заголовок должен содержать номер таски и краткое описание, например:
+# Pull request
+1. The title should contain the task number and a short description, for example:
 
    **#4 routing base implementation**
 
-2. В описании указываем сделанные изменения (можно повторить тексты комитов или описать более подробно), 
+2. In the description we indicate the changes made (you can repeat the texts of the commits or describe changes more detailed),
 
-    если указать номер issue через **#**, ссылка на него добавится к пулл реквесту например:
+    if you specify the issue number using **#**, a link to it will be added to the pull request, for example:
 
     **issue [#4](https://github.com/ita-social-projects/dokazovi-fe/issues/4)**
 
@@ -85,21 +85,21 @@ Use the body to explain motivation for the change and contrasts with previous be
       - add routing logic
 
  
-    По необходимости указываем:
+    if necessary, you can describe:
 
-   - _связанные таски, например:_
+   - _related tasks, for example:_
 
      [dokazovi-fe#2](https://github.com/ita-social-projects/dokazovi-be/issues/2)
 
-   - _зависимость от других PR, например:_
+   - _dependence on other PR, for example:_
 
-      зависит от PR #3
+      depence on PR #3
 
-   - _предпосылки (почему выбрали именно эту библиотеку, какой источник стоит прочесть для лучшего понимания изменений):_
+   - _prerequisites (why did you choose this library, which source is worth reading for a better understanding of your changes):_
 
-       здесь использовался новый подход к роутингу, почитать о нем можно здесь [article](https://google.com/)
+        a new approach to routing was used here, you can read about it in this [article](https://google.com/)
 
-   - _проблемы, с которыми столкнулись_
+   - _the problems you was facing_
 
 
 ## Useful links

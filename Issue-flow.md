@@ -83,6 +83,8 @@ Closes #234
 
 Closes #123, #245, #992
 
+***
+
 Example:
 
 **Closes #392**

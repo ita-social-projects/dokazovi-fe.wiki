@@ -19,6 +19,7 @@ Working process:
   * Create new **feature** branch from **develop** branch
 * **Step 2**
   * Make commits to your **feature** branch
+  * Checkout to your local **develop** branch download new commits from remote develop using `git pull origin develop`
   * Merge your **feature** branch to your local **develop** branch
 * **Step 3**
   * Make pull request to remote **develop** using [dokazovi-fe](https://github.com/ita-social-projects/dokazovi-fe)

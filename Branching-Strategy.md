@@ -42,6 +42,8 @@ Working process:
 * [One Flow strategy](https://www.endoflineblog.com/gitflow-considered-harmful)
 * [Branching стратегии в Git](https://bool.dev/blog/detail/git-branching-strategies)
 
+## Extenstion for Git Flow
+* [Git Flow extension](https://github.com/nvie/gitflow)
 ***
 
 ## My presentation:

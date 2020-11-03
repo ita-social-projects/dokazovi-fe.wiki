@@ -16,11 +16,11 @@ All **feature** branches creates and merge from/to **develop** branch.
 Working process:
 * **Step 1**
   * Clone this repo to your local computer using next command `git clone https://github.com/ita-social-projects/dokazovi-fe.git`
-  * Create new **feature** branch from **develop** branch
 * **Step 2**
+  * Create new **feature** branch from **develop** branch
   * Make commits to your **feature** branch
   * Checkout to your local **develop** branch download new commits from remote develop using `git pull origin develop`
-  * Merge your **feature** branch to your local **develop** branch
+  * Merge your **feature** branch to your local **develop** branch (note: fix merge conflicts if necessary)
 * **Step 3**
   * Make pull request to remote **develop** using [dokazovi-fe](https://github.com/ita-social-projects/dokazovi-fe)
 
@@ -36,10 +36,10 @@ Working process:
 
 ***
 ## Useful links:
-* [article#1](https://pradeeploganathan.com/git/git-branching-strategies/)
-* [article#2](https://medium.com/@patrickporto/4-branching-workflows-for-git-30d0aaee7bf)
-* [article#3](https://www.endoflineblog.com/gitflow-considered-harmful)
-* [article#4](https://bool.dev/blog/detail/git-branching-strategies)
+* [Git branching strategies](https://pradeeploganathan.com/git/git-branching-strategies/)
+* [4 branching workflows for Git](https://medium.com/@patrickporto/4-branching-workflows-for-git-30d0aaee7bf)
+* [One Flow strategy](https://www.endoflineblog.com/gitflow-considered-harmful)
+* [Branching стратегии в Git](https://bool.dev/blog/detail/git-branching-strategies)
 
 
 ***

@@ -1,11 +1,31 @@
 # Branching Strategy
 
 ***
+## Chosen strategy - Git Flow
+![Git Flow](https://i.imgur.com/QWH9Qgb.png)
+***
+We have next branches:
+1. **master**
+2. **hotfix**
+3. **release**
+4. **develop**
+5. **feature**
+
+All **feature** branches creates and merge from **develop** branch.
+
+Working process:
+* **Step 1**
+  * Clone this repo to your local computer using next command `git clone https://github.com/ita-social-projects/dokazovi-fe.git`
+  * Create new **feature** branch from **develop** branch
+* **Step 2**
+  * Make commits to your **feature** branch
+  * Merge your **feature** branch to your local **develop** branch
+* **Step 3**
+  * Make pull request to remote **develop** using [dokazovi-fe](https://github.com/ita-social-projects/dokazovi-fe)
+
+***
 
 ## Visual representation of different strategies:
-
-### Git Flow
-![Git Flow](https://i.imgur.com/QWH9Qgb.png)
 
 ### GitHub Flow
 ![GitHub Flow](https://i.imgur.com/lcpcEcM.png)

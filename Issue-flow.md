@@ -36,7 +36,8 @@
 
    - _проблемы, с которыми столкнулись_
 
-## Ссылки
+
+## Useful links
  [Linking a pull request to an issue](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue)
 
 [Autolinked references and URLs](https://docs.github.com/en/free-pro-team@latest/github/writing-on-github/autolinked-references-and-urls#issues-and-pull-requests)

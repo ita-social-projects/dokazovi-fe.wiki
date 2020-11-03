@@ -11,7 +11,7 @@ We have next branches:
 4. **develop**
 5. **feature**
 
-All **feature** branches creates and merge from **develop** branch.
+All **feature** branches creates and merge from/to **develop** branch.
 
 Working process:
 * **Step 1**

@@ -19,6 +19,22 @@ A unit might be an individual function, method, precodure, module or object.
 
 ***
 
+## Examples
+
+Simple react component:
+
+![Simple react component](https://i.imgur.com/lH5Rzcz.png)
+
+Necessary imports and using **beforeEach** and **afterEach** blocks for isolate the effects of a test to itself
+
+![Preparation part](https://i.imgur.com/A6lWri1.png)
+
+**IT** method:
+
+![test itself](https://i.imgur.com/Nor9qDy.png)
+
+***
+
 ## React Testing Library elements & functions
 
   * The **render** function returns the following objects and helper functions:
@@ -100,19 +116,7 @@ official documentation recommend using Mock Service Worker library to declarativ
 
 Example is [here](https://testing-library.com/docs/react-testing-library/example-intro/#mock)
 
-## Examples
-
-Simple react component:
-
-![Simple react component](https://i.imgur.com/lH5Rzcz.png)
-
-Necessary imports and using **beforeEach** and **afterEach** blocks for isolate the effects of a test to itself
-
-![Preparation part](https://i.imgur.com/A6lWri1.png)
-
-**IT** method:
-
-![test itself](https://i.imgur.com/Nor9qDy.png)
+***
 
 ## Useful links
 * [Other test examples](https://reactjs.org/docs/testing-recipes.html)

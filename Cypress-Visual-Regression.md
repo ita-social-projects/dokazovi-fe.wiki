@@ -101,6 +101,7 @@ npm run cy:test
 ```
 By running this command you will get reference screenshots. 
 Screenshots will be stored in the `/testcypress/cypress/snapshots/screenshot.spec.js` folder.
+
 ![screenshots folder](https://i.imgur.com/0tqEtpP.png)
 
 All tests will be passed.

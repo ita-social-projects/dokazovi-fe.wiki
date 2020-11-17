@@ -3,6 +3,7 @@
 - [Cypress Image Snapshot](#cypress-image-snapshot)
 - [Sample project](#sample-project)
 - [Additional info](#additional-info)
+- [Presentation](#presentation)
 
 # # Why Cypress?
 
@@ -142,4 +143,5 @@ You can update reference screenshots with this command
 ```bash
 npx cypress run --spec "cypress/integration/screenshot.spec.js" --env updateSnapshots=true
 ```
+### Presentation
 [Presentation](https://drive.google.com/file/d/1Qsc4zkskRKPgbBUyuBfyLNV4lAE83iHe/view?usp=sharing)

@@ -1,8 +1,8 @@
 Сontents
-[Installing Cypress](#installing_cypress)
-[Cypress Image Snapshot](#cypress-image_snapshot)
-[Sample project](#sample_project)
- [Additional info](###additional_info)
+- [Installing Cypress](#installing-cypress)
+- [Cypress Image Snapshot](#cypress-image-snapshot)
+- [Sample project](#sample-project)
+- [Additional info](###additional-info)
 
 # # Why Cypress?
 

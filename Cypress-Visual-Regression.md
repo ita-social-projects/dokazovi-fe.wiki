@@ -142,3 +142,4 @@ You can update reference screenshots with this command
 ```bash
 npx cypress run --spec "cypress/integration/screenshot.spec.js" --env updateSnapshots=true
 ```
+[Presentation](https://drive.google.com/file/d/1Qsc4zkskRKPgbBUyuBfyLNV4lAE83iHe/view?usp=sharing)

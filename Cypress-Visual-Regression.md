@@ -2,7 +2,7 @@
 - [Installing Cypress](#installing-cypress)
 - [Cypress Image Snapshot](#cypress-image-snapshot)
 - [Sample project](#sample-project)
-- [Additional info](###additional-info)
+- [Additional info](#additional-info)
 
 # # Why Cypress?
 

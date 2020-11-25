@@ -49,3 +49,5 @@ Important command for deploy because heroku set a dynamic port to your free **do
 #### After all steps make some changes in your project, commit and push to the release branch - it will trigger an action in Actions tab of your repo:
 
 ![triggered action](https://i.imgur.com/3OeFUyO.png)
+
+#### Action will install dependencies, run linter, run build, run tests (CI part) and deploy your project to the heroku (CD part).

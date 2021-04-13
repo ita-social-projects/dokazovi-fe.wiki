@@ -103,7 +103,7 @@ We have props passed to the component (min and max). When we reach any of the ra
         if (counter !== min && !hasEdited) {
           setHasEdited(true);
         }
-      }, [counter, hasEdited, min]);
+      }, [counter]);
     
       return (
         <div className="RangeCounter">
@@ -128,6 +128,11 @@ We have props passed to the component (min and max). When we reach any of the ra
           )}
         </div>
       );
+    };
+
+    RangeCounter.defaultProps = {
+    min: 0,
+    max: 10
     };
 
 We will be testing a few scenarios

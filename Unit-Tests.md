@@ -116,14 +116,14 @@ We have props passed to the component (min and max). When we reach any of the ra
           <div className="RangeCounter__controls">
             <button
               disabled={counter <= min}
-              onClick={() => setCounter(counter - 1)}
+              onClick={() => setCounter(counter => counter - 1)}
             >
               -
             </button>
             <span data-testid="counter-value">{counter}</span>
             <button
               disabled={counter >= max}
-              onClick={() => setCounter(counter + 1)}
+              onClick={() => setCounter(counter => counter + 1)}
            >
              +
             </button>

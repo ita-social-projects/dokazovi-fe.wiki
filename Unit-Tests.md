@@ -64,14 +64,14 @@ Here we can see some statistics taken from https://www.npmtrends.com/ and https:
 
 ![2](https://i.imgur.com/DWD2K2Q.jpg)
 
-Taking into account the data mentioned above we can opt **Jest Framework**  as a test runner, assertion library and instrument for mocking functions.
+Taking into account the data mentioned above we can opt **Jest Framework**  as a test runner.
 
-However, considering the nature of the project, namely that we use functional component approach (hooks etc.), we need some additional mechanism, test util, which helps us to make appropriate tests within the project environment.
+However, considering the nature of the project, namely that we use functional component approach (hooks etc.), we need some additional mechanism, **React Test Library** -test util, which gives an access to assertion functions and helps us to make appropriate tests within the project environment.
 
-Additionally, to avoid all the repetitive patterns that arise in Jest as assertion library and mocking function the following solution might be considered: 
+Also, we can use some additional assertion and mocking library: 
 
-* @testing-library/jest-dom library as a provider of a set of custom jest matchers that you can use to extend jest. These will make your tests more declarative, clear to read and to maintain.
-* Mock Service Worker as an API mocking library that uses Service Worker API to intercept actual requests.
+* @testing-library/jest-dom library - a provider of a set of custom jest matchers that you can use to extend jest. These will make your tests more declarative, clear to read and to maintain.
+* Mock Service Worker - an API mocking library that uses Service Worker API to intercept actual requests.
 
 **Testing Library**
 
